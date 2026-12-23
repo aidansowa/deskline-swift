@@ -1,9 +1,7 @@
 // swift-tools-version:5.9
-// Publish-ready Swift Package Index metadata. Not published:
-// there is no public package repository or release tag yet, and
-// Swift packages version by git tag, so there is no version
-// field here. Publishing waits for owner registry accounts and
-// approval, per docs/sdk-publish-runbook-v2.md in the repository.
+// Swift packages version by git tag, so there is no version field here.
+// Version 0.1.0 is published from https://github.com/aidansowa/deskline-swift
+// and indexed by Swift Package Index.
 import PackageDescription
 
 let package = Package(
